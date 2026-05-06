@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+}
+.para1{
+    font-family: Poppins ;
+    font-size: 18px;
+    color: #111111;
+}
+
+.para2{
+    font-family: 'Edu AU VIC WA NT Guides', cursive;
+    font-size: 18px;
+    color: #ff990f;
+}
+.para3{
+    font-family:DynaPuff  ;
+    font-size: 18px;
+    color: #326703;
+}
+
+.para4{
+       font-family: 'Playwrite Argentina Guides Static', cursive;
+    font-size: 18px;
+    color: #244442;
+}
+
+h2{
+    margin-top: 20px;
+}
